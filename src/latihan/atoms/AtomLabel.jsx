@@ -1,9 +1,11 @@
 import React from "react";
 
-function AtomLabel() {
+function AtomLabel({ children, ...props }) {
   return (
     <>
-      <label className="me-1">Label</label>
+      <label {...props} className={`me-1 ${props.className ?? ""}`}>
+        {children}
+      </label>
     </>
   );
 }
