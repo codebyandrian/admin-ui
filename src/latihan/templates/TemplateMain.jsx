@@ -1,5 +1,6 @@
 import React from "react";
 import HomeIcon from "@mui/icons-material/Home";
+import AtomIcon from "../atoms/AtomIcon";
 
 const TemplateMain = ({ children }) => {
   return (
@@ -15,7 +16,9 @@ const TemplateMain = ({ children }) => {
               <div className="border py-2 px-10 hidden sm:block">Menu 1</div>
             </div>
             <div className="flex justify-center">
-              <div className="border p-2">Icon 2</div>
+              <div className="border p-2">
+                <AtomIcon.Overview />
+              </div>
               <div className="border py-2 px-10 hidden sm:block">Menu 2</div>
             </div>
           </nav>
