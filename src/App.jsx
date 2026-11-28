@@ -1,6 +1,7 @@
 import "./App.css";
 import SignInPage from "./pages/signIn";
 import SignUpPage from "./pages/signUp";
+import ErrorPage from "./pages/error";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
     {
       path: "/",
       element: <div>Halaman Utama</div>,
+      errorElement: <ErrorPage />,
     },
     {
       path: "/login",
