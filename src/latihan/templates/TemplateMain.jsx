@@ -1,4 +1,5 @@
 import React from "react";
+import HomeIcon from "@mui/icons-material/Home";
 
 const TemplateMain = ({ children }) => {
   return (
@@ -8,7 +9,9 @@ const TemplateMain = ({ children }) => {
           <div className="text-center p-2 text-md sm:text-5xl">LOGO</div>
           <nav>
             <div className="flex justify-center">
-              <div className="border p-2">Icon 1</div>
+              <div className="border p-2">
+                <HomeIcon />
+              </div>
               <div className="border py-2 px-10 hidden sm:block">Menu 1</div>
             </div>
             <div className="flex justify-center">
