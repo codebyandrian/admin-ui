@@ -6,7 +6,7 @@ import ExpenseSVG from "../../assets/icons/Expencces.svg?react";
 import GoalSVG from "../../assets/icons/Goal.svg?react";
 import SettingSVG from "../../assets/icons/Settings.svg?react";
 import DetailSVG from "../../assets/icons/Icon.svg?react";
-import ChevronRightSVG from "../../assets/icons/chevrons-right.svg?react";
+import ChevronRightSVG from "../../assets/icons/chevron-right.svg?react";
 import LogoutSVG from "../../assets/icons/Icon2.svg?react";
 
 const Icon = {
