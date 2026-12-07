@@ -46,7 +46,14 @@ export default function DotsMobileStepper(props) {
         steps={steps}
         position="static"
         activeStep={activeStep}
-        sx={{ maxWidth: 400, flexGrow: 1 }}
+        sx={{
+          "& .MuiMobileStepper-dot": {
+            backgroundColor: "darkgray",
+          },
+          "& .MuiMobileStepper-dotActive": {
+            backgroundColor: "#299D91",
+          },
+        }}
         slotProps={{
           progress: {
             "aria-label": "stepper dotted progress",
@@ -58,6 +65,7 @@ export default function DotsMobileStepper(props) {
             onClick={handleNext}
             disabled={activeStep === data.length - 1}
             ref={nextButtonRef}
+            sx={{ color: "black" }}
           >
             Next
             {theme.direction === "rtl" ? (
@@ -73,6 +81,7 @@ export default function DotsMobileStepper(props) {
             onClick={handleBack}
             disabled={activeStep === 0}
             ref={backButtonRef}
+            sx={{ color: "black" }}
           >
             {theme.direction === "rtl" ? (
               <KeyboardArrowRight />
