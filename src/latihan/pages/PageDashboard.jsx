@@ -1,11 +1,19 @@
 import React, { useState } from "react";
 import TemplateMain from "../templates/TemplateMain";
 import AtomCard from "../atoms/AtomCard";
+import DotsMobileStepper from "../atoms/DotsMobileStepper";
 
 const data = [
   { id: 1, desc: "Universitas" },
   { id: 2, desc: "Dian" },
   { id: 3, desc: "Nuswantoro" },
+];
+
+const daftar = [
+  "Teknik Informatika",
+  "Sistem Informasi",
+  "Desain Komunikasi Visual",
+  "Ilmu Komunikasi",
 ];
 
 const PageDashboard = () => {
@@ -34,7 +42,9 @@ const PageDashboard = () => {
             </div>
           </div>
         </AtomCard>
-        <AtomCard className="sm:col-span-4 bg-white">Dashboard 2</AtomCard>
+        <AtomCard className="sm:col-span-4 bg-white">
+          <DotsMobileStepper data={daftar} />
+        </AtomCard>
         <AtomCard className="sm:col-span-4 bg-white">Dashboard 3</AtomCard>
         <AtomCard className="sm:col-span-8 bg-white">Dashboard 4</AtomCard>
       </div>
