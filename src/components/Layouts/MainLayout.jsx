@@ -52,7 +52,7 @@ function MainLayout(props) {
           </div>
           <div>
             <div className="flex bg-special-bg3 text-white px-4 py-3 rounded-md">
-              <div className="mx-auto sm:mx-0">
+              <div className="mx-auto sm:mx-0 text-primary">
                 <Icon.Logout />
               </div>
               <div className="ms-3 hidden sm:block">Logout</div>
@@ -81,7 +81,7 @@ function MainLayout(props) {
             </div>
             <div className="flex items-center">
               <div className="me-10">
-                <NotificationsIcon className="text-gray-01 scale-110" />
+                <NotificationsIcon className="text-primary scale-110" />
               </div>
               <Input backgroundColor="bg-white" border="border-white" />
             </div>
